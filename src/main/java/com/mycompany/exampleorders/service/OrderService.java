@@ -5,6 +5,7 @@
 package com.mycompany.exampleorders.service;
 
 import com.mycompany.exampleorders.model.Order;
+import interfaces.IOrderRepository;
 import repository.OrderRepository;
 
 /**
@@ -12,9 +13,9 @@ import repository.OrderRepository;
  * @author brianda
  */
 public class OrderService {
-     private OrderRepository repository;
+     private IOrderRepository repository;
 
-    public OrderService(OrderRepository repository) {
+    public OrderService(IOrderRepository repository) {
         this.repository = repository;
     }
 
